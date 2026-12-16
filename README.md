@@ -45,7 +45,7 @@ contact: arunav.jsr.0604@gmail.com
 <a href="https://github.com/TiKkU12345/Resume-ai-DB"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
 </td>
 <td width="50%" valign="top">
-<h4>📚 DocMind — RAG Knowledge Assistant</h4>
+<h4>📚 DocMind v2 — RAG Knowledge Assistant</h4>
 <p>RAG document Q&A. FastAPI + FAISS + fastembed (all-MiniLM-L6-v2) + Groq (default model openai/gpt-oss-120b, override with GROQ_MODEL), Streamlit frontend..</p>
 <a href="https://docmind-app.streamlit.app"><img src="https://img.shields.io/badge/Live%20Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/></a>
 </td>
